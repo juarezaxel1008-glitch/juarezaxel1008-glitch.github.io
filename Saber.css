@@ -1,0 +1,118 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Lato', sans-serif;
+    /* Usamos el fondo de rombos que subiste */
+    background-image: url("Fondo\ 3.png");
+    background-size: cover;
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+
+/* HEADER CON OLA (Igual al Inicio) */
+.header-wave { position: relative; background: #00b561; height: 80px; z-index: 100; }
+.nav-contenido { display: flex; justify-content: space-between; align-items: center; padding: 0 5%; height: 100%; }
+.logo img { height: 70px; margin-top: 10px; }
+.menu a { text-decoration: none; color: #000; font-weight: 700; margin: 0 15px; font-size: 14px; text-transform: uppercase; }
+.menu a.activo { border-bottom: 2px solid #000; }
+.icono-nav { width: 40px; margin-left: 20px; }
+.wave { position: absolute; top: 79px; width: 100%; height: 60px; z-index: 5; }
+
+/* CONTENEDOR PRINCIPAL */
+.sabermas-page {
+    padding-top: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* LÍNEA DE TIEMPO */
+.timeline-container {
+    position: relative;
+    width: 90%;
+    height: 550px; /* Espacio para arriba y abajo */
+    margin: 50px 0;
+    display: flex;
+    align-items: center;
+}
+
+.timeline-main-line {
+    position: absolute;
+    width: 100%;
+    height: 8px;
+    background: #00b561;
+    border-radius: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* PUNTOS Y CARDS */
+.timeline-point {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 200px;
+}
+
+.agave-icon {
+    width: 45px;
+    height: 45px;
+    background: white;
+    border-radius: 50%;
+    border: 3px solid #00b561;
+    z-index: 10;
+}
+
+.connector-vertical {
+    width: 4px;
+    height: 40px;
+    background: #00b561;
+}
+
+/* TARJETAS */
+.info-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border: 1px solid #00b561;
+    text-align: center;
+    font-size: 13px;
+    width: 220px;
+}
+
+.info-card strong {
+    display: block;
+    color: #00b561;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+/* POSICIONAMIENTO ARRIBA */
+.step-up {
+    top: calc(50% - 170px); /* Ajuste para que el icono quede sobre la línea */
+    flex-direction: column;
+}
+
+/* POSICIONAMIENTO ABAJO */
+.step-down {
+    top: 50%; /* Empieza en la línea */
+    flex-direction: column;
+}
+.step-down .agave-icon { margin-top: -22px; } /* Centra el icono en la línea */
+
+/* TEXTO FINAL */
+.side-text { text-align: center; padding: 40px 20px; width: 100%; }
+.side-text h1 { font-family: 'Bebas Neue', sans-serif; font-size: 70px; margin-bottom: 10px; }
+.side-text p { max-width: 700px; margin: 0 auto; font-size: 18px; line-height: 1.6; }
+
+/* MÓVIL */
+@media (max-width: 900px) {
+    .timeline-container { height: auto; flex-direction: column; }
+    .timeline-main-line { display: none; }
+    .timeline-point { position: relative; left: 0 !important; margin-bottom: 40px; }
+    .connector-vertical { display: none; }
+}

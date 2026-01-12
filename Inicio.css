@@ -1,0 +1,310 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+}
+
+/* ===== HEADER ===== */
+.header-wave {
+    position: relative;
+    background: #00b561;
+}
+
+.nav-contenido {
+    height: 80px; /* Un poco más alto para espacio */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    position: relative;
+    z-index: 10;
+}
+
+.logo img {
+    height: 80px;
+    margin-top: 10px; /* Ajuste visual para que sobresalga un poco si es necesario */
+}
+
+.menu a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #000;
+    font-weight: 700; /* Más negrita como en la imagen */
+    font-size: 14px;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #fff;
+}
+
+.menu a.activo {
+    /* Opcional: subrayado o negrita extra */
+    border-bottom: 2px solid #000;
+}
+
+.iconos {
+    display: flex;
+    align-items: center;
+    gap: 50px; /* Espacio entre el carrito y el usuario */
+}
+
+.icono-nav {
+    width: 60px; /* Tamaño estandarizado para iconos */
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.icono-nav:hover {
+    transform: scale(1.1);
+}
+
+.wave {
+    position: absolute;
+    left: 0;
+    top: 79px; /* Ajustado para pegar con el header */
+    width: 100%;
+    height: 60px;
+    z-index: 5;
+    pointer-events: none; /* Para poder hacer click debajo si fuera necesario */
+}
+
+/* ===== HERO ===== */
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding-top: 80px; /* Compensar el header */
+}
+
+.fondo {
+    position: absolute;
+    inset: 0;
+    /* IMPORTANTE: Asegúrate de que esta ruta apunte a tu segunda imagen (el paisaje) */
+    background-image: url("Inicio\ Fotos/Fondo.jpg");
+    background-size: cover;
+    background-position: center bottom; /* Enfoca la parte de abajo (agaves) */
+    z-index: 1;
+    /* Opcional: Un filtro ligero para que el texto negro se lea mejor si el cielo es muy claro */
+    filter: brightness(1.1); 
+}
+
+.hero-contenido {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1200px;
+    /* ELIMINADO EL FONDO BLANCO para que se vea el paisaje */
+    background: transparent; 
+}
+
+.hero-texto {
+    flex: 1;
+    max-width: 500px;
+    color: #000; /* Texto negro como en la imagen 1 */
+}
+
+.hero-texto h1 {
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1;
+    margin-bottom: 5px;
+}
+
+/* Estilo específico para "MEXCAANDA" igual a la imagen */
+.hero-texto h1 span {
+    font-family: 'Bebas Neue', sans-serif; /* Fuente alta y estrecha */
+    font-size: 100px;
+    letter-spacing: 2px;
+    display: block;
+    margin-top: -10px;
+}
+
+.subtitulo {
+    font-size: 24px;
+    font-style: italic;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.descripcion {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 40px;
+    max-width: 90%;
+}
+
+/* Estilo del botón "Tienda" idéntico a la imagen (Cuadrito) */
+.contenedor-boton {
+    border: 3px solid #000;
+    display: inline-block;
+    padding: 5px; /* El espacio entre el borde y el texto */
+}
+
+.btn-tienda {
+    display: block;
+    background: transparent;
+    padding: 10px 40px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.contenedor-boton:hover {
+    background: #000;
+}
+
+.contenedor-boton:hover .btn-tienda {
+    color: #fff;
+}
+
+.hero-imagen {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-imagen img {
+    max-height: 650px; /* Botella grande */
+    width: auto;
+    filter: drop-shadow(5px 5px 15px rgba(0,0,0,0.3)); /* Sombra para resaltar sobre el fondo */
+}
+
+/* Responsividad básica para móviles */
+@media (max-width: 900px) {
+    .hero-contenido {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 50px;
+    }
+    
+    .hero-imagen {
+        margin-top: 30px;
+        justify-content: center;
+    }
+
+    .hero-texto h1 span {
+        font-size: 70px;
+    }
+    
+    .nav-contenido {
+        padding: 0 20px;
+    }
+    
+    .menu {
+        display: none; /* Aquí deberías implementar un menú móvil si lo deseas */
+    }
+}
+
+/* ===== MODAL EDAD (Se mantiene igual) ===== */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    display: none; /* Oculto por defecto para probar el diseño, JS lo activa */
+}
+/* Agrega aquí el resto del CSS del modal que ya tenías */
+.modal-caja { background: #fff; padding: 40px; border-radius: 8px; text-align: center; }
+.titulo-dorado { color: #00b561; }
+.botones-edad { margin-top: 20px; display: flex; gap: 10px; justify-content: center; }
+.botones-edad button { padding: 10px 30px; cursor: pointer; border: none; font-weight: bold; }
+.btn-si { background: #00b561; color: white; }
+.btn-no { background: #333; color: white; }
+
+/* ===== ESTILOS ALERTA MAYORÍA DE EDAD ===== */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.95); /* Fondo casi negro para ocultar el sitio */
+    display: flex; /* Se cambia a 'none' vía JS después de verificar */
+    justify-content: center;
+    align-items: center;
+    z-index: 10000; /* Por encima de la ola y todo lo demás */
+}
+
+.modal-caja {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.titulo-dorado {
+    font-family: 'Bebas Neue', sans-serif;
+    color: #00b561;
+    font-size: 50px;
+    margin-bottom: 0;
+}
+
+.modal-caja hr {
+    border: 0;
+    height: 1px;
+    background: #ccc;
+    margin: 20px 0;
+}
+
+.texto-legal {
+    font-size: 12px;
+    color: #666;
+    margin-top: 15px;
+}
+
+.botones-edad {
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.botones-edad button {
+    padding: 12px 40px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-si {
+    background: #00b561;
+    color: white;
+}
+
+.btn-si:hover {
+    background: #008a4a;
+}
+
+.btn-no {
+    background: #333;
+    color: white;
+}
+
+/* Evitar scroll mientras la alerta está activa */
+body.modal-abierto {
+    overflow: hidden;
+}

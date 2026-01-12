@@ -1,0 +1,177 @@
+﻿/* ===== RESET GENERAL ===== */
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+
+body {
+    font-family: "Lato", sans-serif;
+    /* CONFIGURACIÓN DE FONDO ÚNICO */
+    background-image: url("Fondo\ sin\ botella.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #fcfcfc;
+}
+
+/* ===== HEADER Y NAVEGACIÓN (Diseño de Ola) ===== */
+.header-wave { 
+    background: #00b561; 
+    position: relative; 
+    height: 80px; /* Altura igual a la del Inicio */
+    z-index: 100; 
+}
+
+.nav-contenido { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 0 5%; 
+    height: 100%;
+    position: relative;
+    z-index: 10;
+}
+
+.logo img { 
+    height: 70px; 
+    margin-top: 10px;
+}
+
+.menu a { 
+    text-decoration: none; 
+    color: #000; 
+    font-weight: 700; 
+    margin: 0 15px; 
+    font-size: 14px; 
+    text-transform: uppercase; 
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #fff;
+}
+
+.menu a.activo { 
+    border-bottom: 2px solid #000; 
+}
+
+.iconos { 
+    display: flex; 
+    align-items: center; 
+    gap: 20px; 
+}
+
+.icono-nav { 
+    width: 35px; 
+    height: auto; 
+    transition: transform 0.2s;
+}
+
+.icono-nav:hover {
+    transform: scale(1.1);
+}
+
+/* LA OLA (SVG) */
+.wave { 
+    position: absolute; 
+    left: 0;
+    top: 79px; /* Ajuste para pegar perfecto al fondo verde */
+    width: 100%; 
+    height: 60px; 
+    z-index: 5;
+    pointer-events: none;
+}
+
+/* ===== CONTENIDO PRINCIPAL ===== */
+.conocenos-main {
+    padding-top: 160px; /* Espacio para que la ola no tape el texto */
+    max-width: 1300px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.hero-text {
+    margin-bottom: 40px;
+    padding: 0 20px;
+}
+
+.slogan {
+    font-size: 22px;
+    font-style: italic;
+    color: #333;
+}
+
+.brand {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 100px;
+    line-height: 0.8;
+    margin: 15px 0;
+    color: #000;
+}
+
+.intro-p {
+    font-size: 20px;
+    max-width: 850px;
+    margin: 0 auto;
+    color: #111;
+    font-weight: 400;
+}
+
+/* ===== GRID DE 3 COLUMNAS: TEXTO - BOTELLA - TEXTO ===== */
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    padding: 40px;
+}
+
+.text-block p {
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: justify;
+    color: #111;
+    background: rgba(255, 255, 255, 0.85); /* Fondo blanco traslúcido para legibilidad */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border: 1px solid rgba(0, 181, 97, 0.2);
+}
+
+.image-block {
+    display: flex;
+    justify-content: center;
+}
+
+.botella-img {
+    max-height: 550px;
+    width: auto;
+    filter: drop-shadow(0 20px 40px rgba(0,0,0,0.3));
+}
+
+/* ===== RESPONSIVE PARA MÓVILES ===== */
+@media (max-width: 1000px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .image-block {
+        order: -1; /* Mueve la botella al principio en móviles */
+        margin-bottom: 20px;
+    }
+    
+    .brand {
+        font-size: 70px;
+    }
+
+    .hero-text {
+        padding-top: 20px;
+    }
+    
+    .menu {
+        display: none; /* Ocultar menú en móvil o convertir a hamburguesa */
+    }
+}

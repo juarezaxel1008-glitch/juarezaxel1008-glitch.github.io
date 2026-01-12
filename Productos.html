@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mexcaanda | Productos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Productos.css">
+</head>
+<body>
+
+<header class="header-wave">
+    <div class="nav-contenido">
+        <div class="logo">
+            <a href="Inicio.html"><img src="Inicio Fotos/Logo.png" alt="Logo Mexcaanda"></a>
+        </div>
+        <nav class="menu">
+            <a href="Index.html">INICIO</a>
+            <a href="Conocenos.html">Conócenos</a>
+            <a href="Productos.html" class="activo">Productos</a>
+            <a href="Contacto.html">Contacto</a>
+            <a href="Saber Mas.html">Saber más</a>
+        </nav>
+        <div class="iconos">
+            <a href="Carrito.html"><img src="Inicio Fotos/carrito.png" alt="Carrito" class="icono-nav"></a>
+            <a href="Cuenta.html"><img src="Inicio Fotos/user-icon-on-transparent-background-free-png.png" alt="Usuario" class="icono-nav icono-user"></a>
+        </div>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <path d="M0,40 C240,80 480,0 720,20 960,40 1200,60 1440,30 L1440,0 L0,0 Z" fill="#00b561" />
+    </svg>
+</header>
+
+<main class="producto-page">
+    <div class="container">
+        <aside class="col izquierda">
+            <p class="subtitulo-peque">- Un sueño hecho mezcal -</p>
+            <h1 class="marca">MEXCAANDA</h1>
+            <h2 id="nombreSabor" class="sabor-titulo">Maracuyá</h2>
+            <div id="descripcionSabor" class="descripcion">
+                La suavidad y el sabor ahumado del mezcal se combinan con la intensidad tropical y refrescante de la maracuyá.
+            </div>
+            <div class="precio-line">
+                <span class="lbl">Precio:</span>
+                <span id="precioSabor" class="precio-valor">$220.00</span>
+            </div>
+            <button class="btn-carrito-big">Añadir al carrito <span class="flecha-btn">→</span></button>
+        </aside>
+
+        <section class="col centro">
+            <button class="flecha-nav f-izq" id="btnPrev">❮</button>
+            <div class="producto-display">
+                <img id="imgProducto" src="Inicio Fotos/Maracuya.png" alt="Mezcal Maracuyá">
+            </div>
+            <button class="flecha-nav f-der" id="btnNext">❯</button>
+        </section>
+
+        <aside class="col derecha">
+            <div class="lista-categorias">
+                <h3 class="cat-titulo highlight">Mezcal frutal</h3>
+                <ul id="menuFrutales">
+                    </ul>
+                <h3 class="cat-titulo">Mezcal Naturales</h3>
+                <ul>
+                    <li>Pechuga</li><li>Espadín</li><li>Cuishe</li><li>Tepextate</li><li>Mexicano</li>
+                </ul>
+                <h3 class="cat-titulo">Curados de Mezcal</h3>
+                <ul>
+                    <li>Nanche istmeño</li><li>Cempasúchil</li><li>Ponche de frutas</li><li>Mágico</li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+</main>
+
+<script src="Productos.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: "Lato", sans-serif;
+    background-image: url("Fondo 3.png");
+    background-size: 600px;
+    background-attachment: fixed;
+    background-color: #f9f9f9;
+}
+
+/* HEADER */
+.header-wave {
+    background: #00b561;
+    position: relative;
+    z-index: 10;
+}
+.nav-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+}
+.logo img { height: 60px; }
+.menu a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    margin: 0 15px;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+.menu a.activo { border-bottom: 2px solid #000; }
+
+/* ICONOS */
+.iconos { display: flex; align-items: center; gap: 15px; }
+.icono-nav { width: 30px; height: auto; cursor: pointer; }
+.icono-user { width: 34px; }
+.wave { position: absolute; top: 70px; width: 100%; height: 50px; pointer-events: none; }
+
+/* CONTENEDOR PRINCIPAL - AJUSTADO */
+.producto-page {
+    padding-top: 50px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr 0.7fr; /* Más espacio al centro */
+    max-width: 1400px;
+    margin: 0 auto;
+    gap: 30px;
+    align-items: center;
+    padding: 0 40px;
+}
+
+/* COLUMNA IZQUIERDA */
+.col.izquierda { max-width: 450px; }
+.marca {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 85px;
+    line-height: 0.85;
+    margin-bottom: 10px;
+}
+.sabor-titulo { font-size: 28px; margin-bottom: 10px; }
+.descripcion { font-size: 16px; line-height: 1.5; color: #333; margin-bottom: 20px; }
+.btn-carrito-big {
+    background: #00b561;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* COLUMNA CENTRO */
+.col.centro { display: flex; align-items: center; justify-content: center; gap: 20px; }
+.producto-display img {
+    max-height: 520px;
+    width: auto;
+    filter: drop-shadow(10px 10px 20px rgba(0,0,0,0.1));
+    transition: opacity 0.4s ease;
+}
+.flecha-nav {
+    background: none;
+    border: 3px solid #000;
+    font-size: 24px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* COLUMNA DERECHA */
+.col.derecha { padding-left: 30px; }
+.cat-titulo { font-family: 'Playfair Display', serif; font-size: 20px; margin-top: 25px; }
+.cat-titulo.highlight { background: #00b561; color: white; padding: 2px 10px; }
+ul { list-style: none; }
+li { padding: 4px 0; font-size: 15px; cursor: pointer; color: #555; }
+li.active { font-weight: bold; color: #000; border-left: 3px solid #00b561; padding-left: 8px; }

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mexcaanda | Contacto - Redes Sociales</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Lato', sans-serif;
+        }
+        .header-wave {
+            position: relative;
+            background: #00b561;
+        }
+
+        .nav-contenido {
+            height: 90px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 60px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .nav-contenido::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -25px;
+            width: 100%;
+            height: 80px;
+            background: #00b561;
+            border-radius: 0 0 60% 60%;
+            z-index: -1;
+        }
+
+        .logo img {
+            height: 80px;
+        }
+
+        .menu a {
+            margin: 0 12px;
+            text-decoration: none;
+            color: #000;
+            font-weight: bold;
+        }
+
+        .menu a.activo {
+            border-bottom: 2px solid #000;
+        }
+
+        .iconos img {
+            width: 70px;
+            cursor: pointer;
+        }
+
+        .wave {
+            position: absolute;
+            left: 0;
+            bottom: -1px;
+            width: 100%;
+            height: 80px;
+            z-index: 1;
+        }
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.9);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+
+        .modal-caja {
+            background: #fff;
+            padding: 40px;
+            width: 420px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .titulo-dorado {
+            color: #00b561;
+            margin-bottom: 5px;
+        }
+
+        .botones-edad {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .botones-edad button {
+            flex: 1;
+            padding: 12px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        .btn-si {
+            background: #00a651;
+            color: #fff;
+        }
+
+        .btn-si:hover {
+            background: #008f45;
+        }
+
+        .btn-no {
+            background: #333;
+            color: #fff;
+        }
+        .contacto-section {
+            padding: 100px 80px;
+            min-height: calc(100vh - 90px);
+            background-image: url("Imagenes/Fondo.png");
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .contacto-section::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(255, 255, 255, 0.92);
+            z-index: 1;
+        }
+
+        .contacto-contenido {
+            position: relative;
+            z-index: 2;
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            gap: 100px;
+        }
+
+        .contacto-izq {
+            flex: 1;
+        }
+
+        .contacto-izq h1 {
+            font-size: 50px;
+            font-weight: 700;
+            margin-bottom: 40px;
+            color: #000;
+        }
+
+        .contacto-izq h2 {
+            font-size: 32px;
+            color: #00b561;
+            margin: 40px 0 20px;
+        }
+
+        .contacto-izq p {
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .contacto-info p {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 18px;
+            margin: 20px 0;
+        }
+
+        .contacto-info i {
+            font-size: 20px;
+            color: #00b561;
+        }
+
+        .contacto-der {
+            width: 500px;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 15px 18px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+
+        .form-group textarea {
+            height: 140px;
+            resize: vertical;
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 25px 0;
+            font-size: 16px;
+        }
+
+        .btn-enviar {
+            background: #00b561;
+            color: white;
+            padding: 16px 50px;
+            border: none;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .btn-enviar:hover {
+            background: #008f45;
+        }
+
+        .social-icons {
+            margin-top: 60px;
+            text-align: left;
+        }
+
+        .social-icons h2 {
+            font-size: 32px;
+            color: #00b561;
+            margin-bottom: 20px;
+        }
+
+        .social-icons a {
+            font-size: 40px;
+            color: #000;
+            margin-right: 30px;
+            transition: color 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #00b561;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #f8f8f8;
+            font-size: 15px;
+            color: #666;
+            border-top: 1px solid #eee;
+        }
+    </style>
+</head>
+<body>
+
+
+    <!-- HEADER -->
+    <header class="header-wave">
+        <div class="nav-contenido">
+            <div class="logo">
+                <img src="Inicio Fotos/Logo.png" alt="Logo Mexcaanda">
+            </div>
+
+            <nav class="menu">
+                <a href="Index.html">INICIO</a>
+            <a href="Conocenos.html">Conócenos</a>
+            <a href="Productos.html">Productos</a>
+            <a href="Contacto.html" class="activo">Contacto</a>
+            <a href="Saber Mas.html">Saber más</a>
+            </nav>
+
+            <div class="iconos">
+                <img src="Inicio Fotos/carrito.png" alt="Carrito" class="icono-carrito">
+            </div>
+        </div>
+
+        <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none">
+            <path d="M0,40 C240,80 480,0 720,20 960,40 1200,60 1440,30 L1440,0 L0,0 Z" fill="#00b561" />
+        </svg>
+    </header>
+
+    <!-- SECCIÓN CONTACTO -->
+    <section class="contacto-section">
+        <div class="contacto-contenido">
+            <!-- LADO IZQUIERDO -->
+            <div class="contacto-izq">
+                <h1>Formulario de contacto</h1>
+
+                <h2>No seas tímido</h2>
+                <p>No dudes en ponerte en contacto con nosotros. Siempre estamos abiertos a discutir nuevos proyectos, ideas creativas u oportunidades para ser parte de tus visiones.</p>
+
+                <h2>Ubicación</h2>
+                <p>Nezahualcóyotl, Estado de México, México • Ciudad de México, México</p>
+
+                <div class="contacto-info">
+                    <p><i class="fas fa-envelope"></i> Envíanos un correo<br>mexcaanda@hotmail.com</p>
+                    <p><i class="fas fa-phone"></i> Llamanos<br>+52 55 1478 1866</p>
+                </div>
+
+                <div class="social-icons">
+                    <h2>Síguenos</h2>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <!-- LADO DERECHO - FORMULARIO -->
+            <div class="contacto-der">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ingresa tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="number" placeholder="Ingresa tu presupuesto" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Ingresa tu correo electrónico" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Ingresa tu mensaje" required></textarea>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="terminos" required>
+                        <label for="terminos">Acepto los Términos de Servicio</label>
+                    </div>
+
+                    <button type="submit" class="btn-enviar">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </section>    <footer>
+        © 2026 Mexcaanda. Política de privacidad
+    </footer>
+

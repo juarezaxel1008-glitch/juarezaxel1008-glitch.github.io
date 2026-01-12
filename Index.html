@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mexcaanda | Un sueño hecho mezcal</title>
+    <link rel="stylesheet" href="Inicio.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div id="pantalla-edad" class="modal-overlay">
+    <div class="modal-caja">
+        <h2 class="titulo-dorado">MEXCAANDA</h2>
+        <p>UN SUEÑO HECHO MEZCAL</p>
+        <hr>
+        <h3>¿ERES MAYOR DE EDAD?</h3>
+        <p class="texto-legal">Para entrar al sitio debes aceptar nuestra política de privacidad.<br>Evita el exceso.</p>
+        <div class="botones-edad">
+            <button class="btn-si" onclick="verificarEdad(true)">SÍ</button>
+            <button class="btn-no" onclick="verificarEdad(false)">NO</button>
+        </div>
+    </div>
+</div>
+
+<header class="header-wave">
+    <div class="nav-contenido">
+        <div class="logo">
+            <img src="Inicio Fotos/Logo.png" alt="Logo Mexcaanda">
+        </div>
+
+        <nav class="menu">
+            <a href="Inicio.html" class="activo">INICIO</a>
+            <a href="Conocenos.html">Conócenos</a>
+            <a href="Productos.html">Productos</a>
+            <a href="Contacto.html">Contacto</a>
+            <a href="Saber Mas.html">Saber más</a>
+        </nav>
+
+        <div class="iconos">
+            <a href="Carrito.html">
+                <img src="Inicio Fotos/carrito.png" alt="Carrito" class="icono-nav">
+            </a>
+            
+            <<a href="Cuenta.html"><img src="Inicio Fotos/user-icon-on-transparent-background-free-png.png" alt="Usuario" class="icono-nav icono-user"></a>
+        </div>
+    </div>
+
+    <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <path d="M0,40 C240,80 480,0 720,20 960,40 1200,60 1440,30 L1440,0 L0,0 Z" fill="#00b561" />
+    </svg>
+</header>
+
+<section class="hero">
+    <div class="fondo"></div>
+
+    <div class="hero-contenido">
+        <div class="hero-texto">
+            <h1>Bienvenido a <br><span>MEXCAANDA</span></h1>
+            <p class="subtitulo">- Un sueño hecho mezcal -</p>
+            <p class="descripcion">Es una bebida artesanal que destaca por su diversidad de sabores y su rica tradición cultural, siendo uno de los mejores representantes de la destilación de agave en México.</p>
+            
+            <div class="contenedor-boton">
+                <a href="Productos.html" class="btn-tienda">TIENDA</a>
+            </div>
+        </div>
+
+        <div class="hero-imagen">
+            <img src="Inicio Fotos/Botella.png" alt="Botella Mexcaanda">
+        </div>
+    </div>
+</section>
+
+<script src="Inicio.js"></script>
+</body>
+</html>
